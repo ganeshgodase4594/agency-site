@@ -1,0 +1,9 @@
+# 8Core Labs – Netlify config
+# Next.js is auto-detected; OpenNext adapter runs with zero extra config.
+# See: https://docs.netlify.com/build/frameworks/framework-setup-guides/nextjs/overview/
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
